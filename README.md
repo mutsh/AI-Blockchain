@@ -23,7 +23,7 @@ The Verifiable AI Model is a consent-aware, blockchain-integrated AI system for 
 
 **Frontend Setup (React DApp):**
 ```bash
-git clone https://github.com/
+[git clone https://github.com/](https://github.com/mutsh/AI-Blockchain.git)
 cd verifiable-ai-model
 npm install
 npm start
